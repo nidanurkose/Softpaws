@@ -1,7 +1,7 @@
 # 🐾 SoftPaws
 
 **SoftPaws**, kedi ve köpek sahiplenmeyi kolaylaştıran basit ve şık bir web sitesi projesidir.  
-Bu proje, **staj sürecinde kendimi geliştirmek** amacıyla; HTML, CSS ve Vanilla JavaScript kullanılarak hazırlanmıştır.
+Bu proje, **staj sürecinde kendimi geliştirmek** amacıyla; HTML, CSS ve JavaScript kullanılarak hazırlanmıştır.
 
 ---
 
